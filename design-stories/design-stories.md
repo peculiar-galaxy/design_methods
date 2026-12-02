@@ -20,4 +20,20 @@
 ![alt text](making.jpg)
 
 
+# The Faces
+
+# EMPATH
+![alt text](empath.jpg)
+# DEFINE
+![alt text](define.jpg)
+# IDEATE
+![alt text](ideate.jpg)
+# PROTOTYPE
+![alt text](prototype.jpg)
+# TEST
+![alt text](test.jpg)
+# ASSESS
+![alt text](assess.jpg)
+
+
 
